@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/User/Desktop/c++/build/cmake_install.cmake",
+		"C:/Users/User/Desktop/c++/build/third_party/JoltPhysics_build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

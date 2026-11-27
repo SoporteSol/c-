@@ -1,0 +1,1 @@
+ libStudioEngine.a third_party/JoltPhysics_build/libJolt.a -ld3d11 -ldxgi -ld3dcompiler -ldwmapi -lole32 -lwinmm -luuid -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 

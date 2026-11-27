@@ -1,0 +1,10 @@
+C:/Users/User/Desktop/c++/build/CMakeFiles/ImGuiStarterApp.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/Juego3D.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/Minecraft3D.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/StudioEngine.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/GTA3D.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/c++/build/CMakeFiles/rebuild_cache.dir
+C:/Users/User/Desktop/c++/build/third_party/JoltPhysics_build/CMakeFiles/Jolt.dir
+C:/Users/User/Desktop/c++/build/third_party/JoltPhysics_build/CMakeFiles/edit_cache.dir
+C:/Users/User/Desktop/c++/build/third_party/JoltPhysics_build/CMakeFiles/rebuild_cache.dir
