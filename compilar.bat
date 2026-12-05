@@ -3,12 +3,12 @@ setlocal EnableExtensions
 cd /d "%~dp0"
 
 echo ==========================================
-echo   Compilando ImGuiStarterApp (Release)
+echo   Compilando Minecraft3D (Release)
 echo ==========================================
 echo.
 
 REM Cerrar si esta abierto para evitar bloqueo del .exe
-taskkill /F /IM ImGuiStarterApp.exe >nul 2>&1
+taskkill /F /IM Minecraft3D.exe >nul 2>&1
 
 if not exist "build\CMakeCache.txt" (
     echo [1/3] Configurando proyecto con CMake...
@@ -19,18 +19,18 @@ if not exist "build\CMakeCache.txt" (
 )
 
 echo.
-echo [2/3] Compilando...
-cmake --build build -j
+echo [2/3] Compilando Minecraft3D...
+cmake --build build --target Minecraft3D -j
 if errorlevel 1 goto :error
 
 echo.
 echo [3/3] Copiando ejecutable...
-copy /Y "build\ImGuiStarterApp.exe" "ImGuiStarterApp.exe" >nul
+copy /Y "build\Minecraft3D.exe" "Minecraft3D.exe" >nul
 if errorlevel 1 goto :error
 
 echo.
 echo ==========================================
-echo   COMPILACION EXITOSA: ImGuiStarterApp.exe
+echo   COMPILACION EXITOSA: Minecraft3D.exe
 echo ==========================================
 if /I not "%~1"=="--nopause" pause
 exit /b 0
